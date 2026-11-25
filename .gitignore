@@ -1,0 +1,25 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# MLflow: tracking y artefactos locales
+mlflow.db
+mlflow.db-journal
+mlflow-artifact-root/
+
+# Modelos generados
+clf-model/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+EOF
